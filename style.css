@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(135deg, #283593, #3949ab);
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 15px;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px 0;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #5c6bc0;
+}
+
+.main-content {
+    margin-left: 240px;
+    padding: 25px;
+}
+
+section {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    scroll-margin-top: 20px;
+}
+
+h1, h2 {
+    color: #283593;
+    margin-bottom: 15px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+}
+
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #e8eaf6;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 180px;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #283593;
+}
+
+input {
+    padding: 12px;
+    margin: 8px 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3949ab;
+}
+
+button {
+    background: #3949ab;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1a237e;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #3949ab;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f4f6fb;
+}
+
+ul {
+    margin: 15px 25px;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 12px;
+    }
+
+    .dashboard-cards {
+        flex-direction: column;
+    }
+
+    input {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    button {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+}

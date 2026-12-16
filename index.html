@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PolicyPro - Policy Holder Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>📄 PolicyPro</h2>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#register">Register Holder</a>
+    <a href="#issue-policy">Issue Policy</a>
+    <a href="#holders">Holders</a>
+    <a href="#details">Holder Detail</a>
+    <a href="#premium">Premium Collection</a>
+    <a href="#renewals">Renewals</a>
+    <a href="#claims">Claims</a>
+    <a href="#reports">Reports</a>
+</div>
+
+<main class="main-content">
+
+    <section class="welcome">
+        <h1>Policy Holder Management</h1>
+        <p>Welcome to PolicyPro Dashboard</p>
+    </section>
+
+    <section id="dashboard">
+        <h2>Dashboard</h2>
+        <div class="dashboard-cards">
+            <div class="card">
+                <h3>Total Holders</h3>
+                <p id="totalHolders">0</p>
+            </div>
+            <div class="card">
+                <h3>Active Policies</h3>
+                <p id="activePolicies">0</p>
+            </div>
+            <div class="card">
+                <h3>Premium Collection</h3>
+                <p id="totalPremium">₹0</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="register">
+        <h2>Register New Holder</h2>
+        <form id="holderForm">
+            <input id="holderName" placeholder="Full Name" required>
+            <input id="holderEmail" type="email" placeholder="Email" required>
+            <input id="policyNumber" placeholder="Policy Number" required>
+            <input id="holderPhone" type="tel" placeholder="Phone Number" required>
+            <input id="holderDate" type="date" required>
+            <button type="submit">Register Holder</button>
+        </form>
+    </section>
+
+    <section id="issue-policy">
+        <h2>Issue Policy</h2>
+        <form id="issueForm">
+            <input id="issueHolder" placeholder="Holder Name" required>
+            <input id="policyType" placeholder="Policy Type" required>
+            <input id="policyAmount" type="number" placeholder="Premium Amount" min="1" required>
+            <button type="submit">Issue Policy</button>
+        </form>
+    </section>
+
+    <section id="holders">
+        <h2>Policy Holders</h2>
+        <input id="searchInput" type="search" placeholder="Search holders...">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Policy Number</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="holderTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="details">
+        <h2>Holder Details</h2>
+        <div id="holderDetails">
+            <p>Select a holder from the table to view details.</p>
+        </div>
+    </section>
+
+    <section id="premium">
+        <h2>Premium Collection</h2>
+        <form id="premiumForm">
+            <input id="premiumPolicy" placeholder="Policy Number" required>
+            <input id="premiumAmount" type="number" placeholder="Premium Amount" min="1" required>
+            <input id="premiumDate" type="date" required>
+            <button type="submit">Record Payment</button>
+        </form>
+    </section>
+
+    <section id="renewals">
+        <h2>Policy Renewals</h2>
+        <form id="renewalForm">
+            <input id="renewalPolicy" placeholder="Policy Number" required>
+            <input id="renewalDate" type="date" required>
+            <button type="submit">Renew Policy</button>
+        </form>
+        <ul id="renewalList"></ul>
+    </section>
+
+    <section id="claims">
+        <h2>Claims Management</h2>
+        <form id="claimForm">
+            <input id="claimPolicy" placeholder="Policy Number" required>
+            <input id="claimReason" placeholder="Claim Reason" required>
+            <button type="submit">Submit Claim</button>
+        </form>
+        <ul id="claimList"></ul>
+    </section>
+
+    <section id="reports">
+        <h2>Reports</h2>
+        <p id="reportSummary">No report data available yet.</p>
+        <button type="button" id="reportButton">Generate Report</button>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
